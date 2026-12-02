@@ -130,8 +130,8 @@ button {
 }
 
 .subtract-button:hover {
-  border-color: #b91c1c;
-  background: #b91c1c;
+  border-color: #b93c1c;
+  background: #b93c1c;
 }
 
 @media (max-width: 700px) {
